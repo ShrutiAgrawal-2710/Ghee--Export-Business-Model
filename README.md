@@ -1,4 +1,4 @@
-<img width="638" height="526" alt="image" src="https://github.com/user-attachments/assets/c6b0955b-25df-4eea-92de-e995f88aa7d2" /># Ghee-Export Business Model
+<img width="638" height="526" alt="image" src="https://github.com/user-attachments/assets/c6b0955b-25df-4eea-92de-e995f88aa7d2" /># Ghee-Export Business Mode
 
 An interactive web prototype evaluating the export feasibility of Indian ghee, butter oil, and anhydrous milk fat (HS 0405.90). Built as a Trade Analytics project using 2025 ITC Trade Map and ITC MacMap data, this tool lets users dynamically adjust market weights, shipping volumes, pricing, and cost assumptions to test profitability and market entry strategies. 
 
