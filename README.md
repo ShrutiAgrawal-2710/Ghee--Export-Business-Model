@@ -1,4 +1,4 @@
-<img width="638" height="526" alt="image" src="https://github.com/user-attachments/assets/c6b0955b-25df-4eea-92de-e995f88aa7d2" />
+
 
 **Ghee-Export Business Model**
 
